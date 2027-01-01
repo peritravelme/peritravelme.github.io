@@ -1,4 +1,4 @@
-const CACHE_NAME = 'travelme-washi-v8';
+const CACHE_NAME = 'travelme-washi-v9';
 const CORE_ASSETS = [
   './',
   './index.html',
