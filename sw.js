@@ -1,4 +1,4 @@
-const CACHE_NAME = 'travelme-app-v12';
+const CACHE_NAME = 'travelme-app-v13';
 const CORE_ASSETS = [
   './',
   './index.html',
