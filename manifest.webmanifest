@@ -1,14 +1,14 @@
 {
-  "name": "TravelMe — Digitaler Reise-Katalog",
+  "name": "TravelMe — Live 3D Reise-App",
   "short_name": "TravelMe",
-  "description": "TravelMe — Schlichter, mobiler Reise-Katalog im Washi-Editorial-Stil (Guatemala 2027 · 21 Tage / 20 Nächte).",
+  "description": "Moderne Reise-App mit 3D-Live-Karte, Buchungen, Reisetagebuch, Entdecken-Hub & Reiseplaner.",
   "lang": "de",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait-primary",
-  "background_color": "#FDF7E7",
-  "theme_color": "#FDF7E7",
+  "background_color": "#F4F6F9",
+  "theme_color": "#F4F6F9",
   "icons": [
     {
       "src": "./icon.svg",

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'travelme-washi-v10';
+const CACHE_NAME = 'travelme-app-v11';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -32,6 +32,7 @@ self.addEventListener('activate', (event) => {
 self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET') return;
   const url = new URL(event.request.url);
+  // Externe Map-Tiles (OpenFreeMap, Carto, OSM) direkt ans Netz durchlassen
   if (url.origin !== self.location.origin) return;
 
   if (event.request.mode === 'navigate') {

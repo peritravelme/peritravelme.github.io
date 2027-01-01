@@ -5,14 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta
       http-equiv="Content-Security-Policy"
-      content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none';"
+      content="default-src 'self'; script-src 'self' blob:; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; connect-src 'self' https://tiles.openfreemap.org https://*.openstreetmap.org https://*.basemaps.cartocdn.com https://demotiles.maplibre.org; font-src 'self' https://tiles.openfreemap.org data:; manifest-src 'self'; base-uri 'self'; object-src 'none';"
     />
     <meta name="referrer" content="no-referrer" />
     <meta
       name="description"
-      content="TravelMe — Schlichter, mobiler Reise-Katalog im Washi-Editorial-Stil (Guatemala 2027 · 21 Tage / 20 Nächte)."
+      content="TravelMe — Moderne 3D-Reise-App mit Live-Karte, Buchungen, Reisetagebuch, Entdecken-Hub & Reiseplaner (Guatemala 2027)."
     />
-    <meta name="theme-color" content="#FDF7E7" />
+    <meta name="theme-color" content="#F4F6F9" />
     <meta name="color-scheme" content="light" />
     <meta name="format-detection" content="telephone=no" />
     <meta name="mobile-web-app-capable" content="yes" />
@@ -22,9 +22,13 @@
     <link rel="icon" type="image/svg+xml" href="./icon.svg" />
     <link rel="apple-touch-icon" href="./icon.svg" />
     <link rel="manifest" href="./manifest.webmanifest" />
-    <title>TravelMe — Digitaler Reise-Katalog</title>
-    <script type="module" crossorigin src="./index-Hv4NtVS4.js"></script>
-    <link rel="stylesheet" crossorigin href="./index-DPPLq2FG.css">
+    <title>TravelMe — Live 3D Reise-App</title>
+    <script type="module" crossorigin src="./index-qj7ZAASL.js"></script>
+    <link rel="modulepreload" crossorigin href="./react-vendor-CI6SGl1L.js">
+    <link rel="modulepreload" crossorigin href="./maplibre-BTr-BA8o.js">
+    <link rel="modulepreload" crossorigin href="./icons-Dl5lEwu1.js">
+    <link rel="stylesheet" crossorigin href="./maplibre-Qd5Q-NHC.css">
+    <link rel="stylesheet" crossorigin href="./index-B-Jw3PtL.css">
   </head>
   <body>
     <div id="root"></div>
