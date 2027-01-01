@@ -1,4 +1,4 @@
-const CACHE_NAME = 'travelme-washi-v2';
+const CACHE_NAME = 'travelme-washi-v3';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -11,6 +11,7 @@ const CORE_ASSETS = [
   './images/poster_05_livingston.png',
   './images/poster_06_flores_tikal.png',
   './images/poster_07_el_paredon.png',
+  './images/poster_08_guatemala_city.png',
 ];
 
 self.addEventListener('install', (event) => {
